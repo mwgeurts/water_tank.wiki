@@ -2,8 +2,8 @@
 
 * [[Home]]
 * [[Installation and Use]]
-* [[Configuration Options]]
-* [[Reference Data Setup]]
+  * [[Configuration Options]]
+  * [[Reference Data Setup]]
 * [[Software Compatibility]]
 * [[Troubleshooting]]
 
