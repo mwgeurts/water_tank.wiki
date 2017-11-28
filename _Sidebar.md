@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Installation and Use]]
 * [[Configuration Options]]
+* [[Detector List]]
 * [[Reference Data Setup]]
 * [[Software Compatibility]]
 * [[Troubleshooting]]
