@@ -1,1 +1,1 @@
-Welcome to the water_tank wiki!
+Welcome to the water_tank wiki! Content is currently being written, please check back soon!
