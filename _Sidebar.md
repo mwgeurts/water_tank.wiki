@@ -23,6 +23,6 @@
 ### Validation
 
 * [[OmniPro Comparison]]
-* [[SNC Profile Comparison]]
+* [[SNC Profiler Comparison]]
 * [[Welleweerd PDD Model]]
 * [[Sauer-Wilbert OF Model]]
