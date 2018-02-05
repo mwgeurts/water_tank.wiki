@@ -1,6 +1,7 @@
 ### General Information
 
 * [[Home]]
+* [[Background]]
 * [[Installation and Use]]
 * [[Configuration Options]]
 * [[Detector List]]
