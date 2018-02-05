@@ -4,7 +4,7 @@
 * [[Installation and Use]]
 * [[Configuration Options]]
 * [[Detector List]]
-* [[Reference Data Setup]]
+* [[Reference Data]]
 * [[Software Compatibility]]
 * [[Troubleshooting]]
 
