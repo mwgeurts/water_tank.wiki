@@ -3,9 +3,9 @@
 * [[Home]]
 * [[Background]]
 * [[Installation and Use]]
+* [[Reference Data]]
 * [[Configuration Options]]
 * [[Detector List]]
-* [[Reference Data]]
 * [[Software Compatibility]]
 * [[Troubleshooting]]
 
