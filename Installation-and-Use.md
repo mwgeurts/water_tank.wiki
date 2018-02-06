@@ -10,7 +10,7 @@ The following page provides information regarding installation and basic use of 
 
 ## Installation
 
-There are three common methods for installation: git-based, app-based, and compiled. The first two require the user to have MATLAB installed with the Image Processing and Curve Fitting toolboxes (Curve Fitting is only needed if applying [[Profile Smoothing]] or performing [[PDD Modeling]]). For a full list of operating system and software pre-requisites, see [[Software Compatibility]].
+There are three common methods for installation: git-based, app-based, and compiled. The first two require the user to have MATLAB installed with the Image Processing and Curve Fitting toolboxes (Curve Fitting is only needed if applying [[Profile Smoothing]] or using the [[Output Factor Analysis]] or [[PDD Modeling]] tools). For a full list of operating system and software pre-requisites, see [[Software Compatibility]].
 
 ### Git-based installation
 
@@ -30,4 +30,14 @@ For users that do not have MATLAB, contact the author to request a compiled vers
 
 ## Getting Started
 
-Following installation, execute the application through its main function `WaterTankAnalysis`. The tool will automatically change to the working directory.
+Following installation, execute the application through its main function `WaterTankAnalysis`. The tool will automatically change to the working directory and initialize the application interface. It is during initialization that the [[Configuration Options]] are read in from the `config.txt` file, the [[Detector List]] is parsed from `detectors.txt`, and the [[Reference Data]] are loaded. 
+
+To open a profile, select the **Profile Format** from the dropdown menu under Input Data (shown below) and then click **Browse**. A file selection modal dialog box will appear allowing you to select which files to load. Note, multiple files can be selected and loaded at once. By default, the dialog box will filter out all files that do not match the file extension(s).
+
+[[input_data.png]]
+
+After clicking **OK**, the dialog box will disappear and the application will attempt to parse the selected files. If the file format supports multiple files, a second dialog box will appear listing all profiles found within the selected file(s) as shown below. You can select all or only a subset of these profiles to load into the application. Note, the application only supports comparison to one reference beam energy, SSD, and field/applicator size, so use this box to select all desired profiles measured under the same conditions (two notable exceptions to this are [[Output Factor Analysis]] and [[PDD Modeling]]).
+
+[[profile_selection.png]]
+
+Once the desired profiles are selected, click **OK** to load the reference data and process the profiles. The tool will automatically attempt to match the profile header and/or file name to the correct machine, SSD, field/applicator size, and detector.
