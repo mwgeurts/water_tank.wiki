@@ -1,4 +1,4 @@
-Questions, issues and/or feature requests can be submitted by users to the [Issues List](https://github.com/mwgeurts/water_tank/issues). Alternatively, email questions and/or requests to the author. Refer to the license file for a full description of the limitations on liability when using or this software or its components.
+Questions, issues and/or feature requests can be submitted by users to the [Issues Tracker](https://github.com/mwgeurts/water_tank/issues). Alternatively, email questions and/or requests to the author. Refer to the license file for a full description of the limitations on liability when using or this software or its components.
 
 ## Known Issues
 
