@@ -2,7 +2,9 @@ There are likely hundreds of applications written (both free and licensed) to vi
 
 The concept is that one can pre-calculate and export a series of static field beam DICOM volumes (see [[Reference Data]] for more information, including scripts to do this automatically in RayStation), then use this tool to analyze water tank scans in real time as they are acquired. 
 
-This could be done as part of commissioning or periodic quality assurance. One advantage to this approach during commissioning is that much of the effort to initially configure and establish preliminary beam models can be performed prior to machine availability using representative beam data (i.e. golden beam data from the vendor or from another institution), thereby compressing the machine installation to go-live timetable.
+This could be done as part of commissioning or periodic quality assurance. One advantage to this approach during commissioning is that much of the effort to initially configure and establish preliminary beam models can be performed prior to machine availability using representative beam data (i.e. golden beam data from the vendor or from another institution), thereby compressing the machine installation to go-live timetable. This workflow is mapped below.
+
+[[commissioning_workflow.png]]
 
 For routine quality assurance, this tool can be used to quickly compare annual or post service water tank data to your TPS rather than having to re-import your new measurements into the physics module. Alternatively, if the TPS is modified, the reference fields can be re-calculated and exported into a new reference data "machine" folder to evaluate the pre- and post- modification agreement to your reference measurements. Being from a center with multiple treatment planning system vendors, I intentionally wrote the tool to be able to toggle between reference data to see which TPS/model version agrees better!
 
