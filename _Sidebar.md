@@ -8,6 +8,7 @@
 * [[Detector List]]
 * [[Software Compatibility]]
 * [[Troubleshooting]]
+* [[References]]
 
 ### Extra Features
 
