@@ -42,6 +42,13 @@ After clicking **OK**, the dialog box will disappear and the application will at
 
 Once the desired profiles are selected, click **OK** to load the reference data and process the profiles. The tool will automatically attempt to match the profile header and/or file name to the correct machine, SSD, field/applicator size, and detector. It will update the corresponding dropdown menus to the best match. For more information on file name and header matching, see [[Configuration Options]].
 
-If [Sun Nuclear IC Profiler](https://www.sunnuclear.com/solutions/machineqa/profiler_family) data is loaded, an additional dialog input box will appear asking if additional buildup was added, as shown below. This value should exclude the inherent 9 mm buildup [Gao, 2009](http://dx.doi.org/10.1120/jacmp.v17i6.6454) within the IC Profiler.
+If [Sun Nuclear IC Profiler](https://www.sunnuclear.com/solutions/machineqa/profiler_family) data is loaded, an additional dialog input box will appear asking if additional buildup was added, as shown below. Enter the buildup in millimeters and click **OK** This value should exclude the inherent 9 mm buildup [(Gao, 2009)](http://dx.doi.org/10.1120/jacmp.v17i6.6454) within the IC Profiler. Note, adding buildup assumes that the selected SSD is to the *surface of the added buildup* and not the Profiler.
 
 [[icp_buildup.png]]
+
+Once matched to a reference dose, the reference profiles corresponding to each measurement will automatically be extracted and plotted in the available figure windows. A [[Gamma Evaluation]] is also performed and plotted on a second y axis overlaying the profiles. To zoom in on a profile, click and drag within a plot. To zoom out, right click and select **Reset to Original View**. If your data includes diagonal profiles, they can also be plotted by selecting the dropdown on the top left corner of each axis and selecting either **P** or **N** for positive or negative diagonals, respectively.
+
+In addition to the plot comparison, various statistics are computed and listed on the Statistics panel. The depth statistics are automatically updated depending on whether the selected energy is a photon (MV) or electron (MeV) beam. 
+
+Finally, the statistics and plots can be exported to a folder by clicking **Export Results**. For more information on the format of the exported data, as well as other export options available, see [[Export Results]].
+
