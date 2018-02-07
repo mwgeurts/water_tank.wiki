@@ -18,7 +18,7 @@
 * [[Profile Smoothing]]
 * [[Profile Normalization]]
 * [[Detector Convolution]]
-* [[Gamma Analysis]]
+* [[Gamma Evaluation]]
 * [[Export Results]]
 * [[Output Factor Analysis]]
 * [[PDD Modeling]]
