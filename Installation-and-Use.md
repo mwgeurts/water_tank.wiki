@@ -7,6 +7,9 @@ The following page provides information regarding installation and basic use of 
    * [App-based installation](#app-based-installation)
    * [Compiled installation](#compiled-installation)
 * [Getting Started](#getting-started)
+   * [Load Water Tank Profiles](#load-water-tank-profiles)
+   * [SNC IC Profiler Buildup](#snc-ic-profiler-buildup)
+   * [Data Processing, Review, and Export](#data-processing-review-and-export)
 
 ## Installation
 
@@ -32,6 +35,8 @@ For users that do not have MATLAB, contact the author to request a compiled vers
 
 Following installation, execute the application through its main function `WaterTankAnalysis`. The tool will automatically change to the working directory and initialize the application interface. It is during initialization that the [[Configuration Options]] are read in from the `config.txt` file, the [[Detector List]] is parsed from `detectors.txt`, and the [[Reference Data]] are loaded. 
 
+### Load Water Tank Profiles
+
 To open a profile, select the **Profile Format** from the dropdown menu under Input Data (shown below) and then click **Browse**. A file selection modal dialog box will appear allowing you to select which files to load. Note, multiple files can be selected and loaded at once. By default, the dialog box will filter out all files that do not match the file extension(s).
 
 [[input_data.png]]
@@ -42,9 +47,13 @@ After clicking **OK**, the dialog box will disappear and the application will at
 
 Once the desired profiles are selected, click **OK** to load the reference data and process the profiles. The tool will automatically attempt to match the profile header and/or file name to the correct machine, SSD, field/applicator size, and detector. It will update the corresponding dropdown menus to the best match. For more information on file name and header matching, see [[Configuration Options]].
 
+### SNC IC Profiler Buildup
+
 If [Sun Nuclear IC Profiler](https://www.sunnuclear.com/solutions/machineqa/profiler_family) data is loaded, an additional dialog input box will appear asking if additional buildup was added, as shown below. Enter the buildup in millimeters and click **OK** This value should exclude the inherent 9 mm buildup [(Gao, 2009)](http://dx.doi.org/10.1120/jacmp.v17i6.6454) within the IC Profiler. Note, adding buildup assumes that the selected SSD is to the *surface of the added buildup* and not the Profiler.
 
 [[icp_buildup.png]]
+
+### Data Processing, Review, and Export
 
 Once matched to a reference dose, the reference profiles corresponding to each measurement will automatically be extracted and plotted in the available figure windows. A [[Gamma Evaluation]] is also performed and plotted on a second y axis overlaying the profiles. To zoom in on a profile, click and drag within a plot. To zoom out, right click and select **Reset to Original View**. If your data includes diagonal profiles, they can also be plotted by selecting the dropdown on the top left corner of each axis and selecting either **P** or **N** for positive or negative diagonals, respectively.
 
