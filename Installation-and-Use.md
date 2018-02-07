@@ -40,4 +40,8 @@ After clicking **OK**, the dialog box will disappear and the application will at
 
 [[profile_selection.png]]
 
-Once the desired profiles are selected, click **OK** to load the reference data and process the profiles. The tool will automatically attempt to match the profile header and/or file name to the correct machine, SSD, field/applicator size, and detector.
+Once the desired profiles are selected, click **OK** to load the reference data and process the profiles. The tool will automatically attempt to match the profile header and/or file name to the correct machine, SSD, field/applicator size, and detector. It will update the corresponding dropdown menus to the best match. For more information on file name and header matching, see [[Configuration Options]].
+
+If [Sun Nuclear IC Profiler](https://www.sunnuclear.com/solutions/machineqa/profiler_family) data is loaded, an additional dialog input box will appear asking if additional buildup was added, as shown below. This value should exclude the inherent 9 mm buildup [Gao, 2009](http://dx.doi.org/10.1120/jacmp.v17i6.6454) within the IC Profiler.
+
+[[icp_buildup.png]]
