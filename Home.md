@@ -2,4 +2,4 @@ The Water Tank Analysis Tool is a standalone GUI written in MATLAB that can be u
 
 This wiki is a repository for installation and use instructions, descriptions of the various features and algorithms employed, as well as validation results and comparisons to other software applications. Refer to the sidebar to the right for a categorical breakdown of content.
 
-[[main_gui.png]]
+[[[main_gui.png]]](https://github.com/mwgeurts/water_tank/wiki/main_gui.png)
