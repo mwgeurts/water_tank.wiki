@@ -50,5 +50,10 @@ Once matched to a reference dose, the reference profiles corresponding to each m
 
 In addition to the plot comparison, various statistics are computed and listed on the Statistics panel. The depth statistics are automatically updated depending on whether the selected energy is a photon (MV) or electron (MeV) beam. 
 
+To apply any additional post-processing to the measured or reference profiles, change one or more of the dropdown menus or inputs listed on the Data Processing Panel, shown below.
+
+[[data_processing.png]]
+
 Finally, the statistics and plots can be exported to a folder by clicking **Export Results**. A folder selection modal dialog box will appear allowing you to select where to save the report and plots. For more information on the format of the exported data, as well as other export options available, see [[Export Results]].
 
+[[top_menu.png]]
