@@ -4,6 +4,7 @@ The MATLAB App and compiled versions of this tool inclued several representative
 
 * [Create Reference CT](#create-reference-ct)
 * [Calculate Reference Plans](#calculate-reference-plans)
+* [Change the Reference Folder Location](#change-the-reference-folder-location)
 * [Organize Dose Volumes into Reference Folder](#organize-dose-volumes-into-reference-folder)
 
 ## Create Reference CT
@@ -14,10 +15,25 @@ The first step in calculating reference dose volumes is to import a phantom CT. 
 
 After importing the reference CT, place one beam for each reference field. If using the included Import Reference tool to import and organize reference dose volumes, name each field using the following notation: `Energy_SSD_Field Size`, where `Energy` is the beam energy with units (`6 MV` for photons or `12 MeV` for electrons), SSD is the SSD in cm (the units can optionally be included), and `Field Size` is a description of the field (for example, `10 x 10` for an open 10 cm x 10 cm field) Note that all three parameters may contain spaces and alphanumeric characters, but not underscores (_). 
 
-Calculate each field using the smallest resolution possible and clinical dose algorithm. Then, export the DICOM RT Plan and all individual beam doses to a folder for import into the Water Tank TPS Comparison Tool.
+Calculate each field using the smallest resolution possible and clinical dose algorithm. Then, export the DICOM RT Plan and all individual beam doses to a folder for import into the Water Tank TPS Comparison Tool. Note, the DICOM files may be stored within the same folder or different sub-directories.
 
 A [script is available in the ray_scripts repository](https://github.com/mwgeurts/ray_scripts) to automatically generate a series of jaw defined, EDW, MLC defined, and electron fields for any number of treatment machines and SSD setups in RayStation. You will need to edit the machine name list to match your commissioned machines as well as export location within the script prior to use.
 
+## Change the Reference Folder Location
+
+
+
 ## Organize Dose Volumes into Reference Folder
 
-Once the DICOM RT Plan and DICOM RT Beam Dose for each field is exported, launch the Water Tank TPS Comparison Tool and click **Import Reference**. A modal dialog folder selection box 
+Once the DICOM RT Plan and DICOM RT Beam Dose for each field is exported, launch the Water Tank TPS Comparison Tool and click **Import Reference**. A folder selection modal dialog box will appear. Navigate to the folder containing the DICOM files, then click **OK**. The function will scan through all files, identify beam dose volumes, and copy them into the reference folder using the following folder structure: 
+
+```
+Machine Name
+  -> Energy
+    -> SSD
+      -> Field Size.dcm
+```
+
+This folder scheme is important. When the Water Tank TPS Comparison Tool application loads, it scans the configured reference folder for machine folders, populating the result with the **Treatment System** selection menu. Under the machine folder, the second level of folders is used to populate the **Beam Energy** selection menu. The third folder level populates the **SSD/Medium** selection menu, and the DICOM file name (minus the `.dcm` extension) populates the **Field/Applicator** selection mem.
+
+Depending on the [[Configuration Settings]], the processed volumes may be compressed and/or masked to reduce space. By default, the volumes are compressed and only the dose data along the transverse/sagittal/coronal and (45&deg;) diagonal axes is retained. This significantly reduces (by a factor of 15 to 20) the size of the reference folder. If you plan to collect off-axis cross-line or in-line profiles, you can disable this masking under the [[Configuration Settings]].
