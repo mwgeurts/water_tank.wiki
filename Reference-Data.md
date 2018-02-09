@@ -21,7 +21,7 @@ A [script is available in the ray_scripts repository](https://github.com/mwgeurt
 
 ## Change the Reference Folder Location
 
-
+The `REFERENCE_PATH` value specified in the `config.txt` [[Configuration Settings]] file determines where the Water Tank TPS Comparison tool will scan for reference dose volumes. By default, the value is `./reference`, which is a sub-folder of the application. If you have installed the tool as an App or installed a compiled version, it may be more logical to change this value to a different location.
 
 ## Organize Dose Volumes into Reference Folder
 
