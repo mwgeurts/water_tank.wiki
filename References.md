@@ -4,4 +4,4 @@
 
 1. Levenshtein, V. I. (1966). Binary codes capable of correcting deletions, insertions, and reversals. Soviet Physics Doklady. 10 (8): 707–710. 
 
-1. Smilowitz, J. B., Das, I. J., Feygelman, V., Fraass, B. A., Geurts, M. W., Kry, S. F., Marshall, I. R., Mihailidis, D. N., Ouhib, Z., Ritter, T., Snyder, M. G. and Fairobent, L. (2015), AAPM Medical Physics Practice Guideline 5.a.: Commissioning and QA of Treatment Planning Dose Calculations — Megavoltage Photon and Electron Beams. Journal of Applied Clinical Medical Physics, 16: 14–34. [doi: 10.1120/jacmp.v16i5.5768](https://doi.org/10.1120/jacmp.v16i5.5768)
+1. Smilowitz, J. B., Das, I. J., Feygelman, V., Fraass, B. A., Geurts, M. W., Kry, S. F., Marshall, I. R., Mihailidis, D. N., Ouhib, Z., Ritter, T., Snyder, M. G. and Fairobent, L. (2015), AAPM Medical Physics Practice Guideline 5.a.: Commissioning and QA of Treatment Planning Dose Calculations - Megavoltage Photon and Electron Beams. Journal of Applied Clinical Medical Physics, 16: 14–34. [doi: 10.1120/jacmp.v16i5.5768](https://doi.org/10.1120/jacmp.v16i5.5768)
