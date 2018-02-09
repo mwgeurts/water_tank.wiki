@@ -22,11 +22,11 @@ A [script is available in the ray_scripts repository](https://github.com/mwgeurt
 
 ## Change the Reference Folder Location
 
-The `REFERENCE_PATH` value specified in the [[Configuration Settings]] file `config.txt` determines where the Water Tank TPS Comparison tool will scan for reference dose volumes. By default, the value is `./reference`, which is a sub-folder of the application. If you have installed the tool as an App or installed a compiled version, it may be more logical to change this value to a different location.
+The `REFERENCE_PATH` value specified in the [[Configuration Options]] file `config.txt` determines where the Water Tank TPS Comparison tool will scan for reference dose volumes. By default, the value is `./reference`, which is a sub-folder of the application. If you have installed the tool as an App or installed a compiled version, it may be more logical to change this value to a different location.
 
 ## Define Isocenter
 
-If your reference plans are set to use an isocenter other than DICOM center (0,0,0), edit the `REFERENCE_ISOX`, `REFERENCE_ISOY`, and `REFERENCE_ISOZ` values specified in the [[Configuration Settings]] file `config.txt` to the DICOM position of isocenter. The Water Tank TPS Comparison Tool will use this coordinate position to extract the reference profile. Alternatively, if you have different reference volumes with different isocenter positions, set the `ASK_REFERENCE_ISO` setting to 1 to prompt you each time you load a water tank profile.
+If your reference plans are set to use an isocenter other than DICOM center (0,0,0), edit the `REFERENCE_ISOX`, `REFERENCE_ISOY`, and `REFERENCE_ISOZ` values specified in the [[Configuration Options]] file `config.txt` to the DICOM position of isocenter. The Water Tank TPS Comparison Tool will use this coordinate position to extract the reference profile. Alternatively, if you have different reference volumes with different isocenter positions, set the `ASK_REFERENCE_ISO` setting to 1 to prompt you each time you load a water tank profile.
 
 ## Organize Dose Volumes into Reference Folder
 
