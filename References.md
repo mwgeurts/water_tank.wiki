@@ -1,7 +1,9 @@
-1. Gao, S., Balter, P. A., Rose, M. and Simon, W. E. (2016), A comparison of methods for monitoring photon beam energy constancy. Journal of Applied Clinical Medical Physics, 17: 242–253. [doi:10.1120/jacmp.v17i6.6454](https://dx.doi.gov/10.1120/jacmp.v17i6.6454)
+1. Barraclough, B., Li, J. G., Lebron, S., Fan, Q., Liu, C. and Yan, G. (2015), A novel convolution-based approach to address ionization chamber volume averaging effect in model-based treatment planning systems. Physics in Medicine & Biology, 60 (16): 6213-26. [doi: 10.1088/0031-9155/60/16/6213](https://doi.org/10.1088/0031-9155/60/16/6213)
 
-1. Kahn, F.M., Doppke, K. P., Hogstrom, K. R., Kutcher, G. J., Nath, R., Prasad, S. C., Purdy, J. A., Rozenfeld, M., Werner, B. L. Clinical electron-beam dosimetry: Report of AAPM Radiation Therapy Committee Task Group No. 25. Medical Physics 18 (1): 73-109. [doi: 10.1118/1.596695](http://dx.doi.org/10.1118/1.596695)
+1. Gao, S., Balter, P. A., Rose, M. and Simon, W. E. (2016), A comparison of methods for monitoring photon beam energy constancy. Journal of Applied Clinical Medical Physics, 17: 242–253. [doi: 10.1120/jacmp.v17i6.6454](https://dx.doi.gov/10.1120/jacmp.v17i6.6454)
 
-1. Levenshtein, V. I. (1966). Binary codes capable of correcting deletions, insertions, and reversals. Soviet Physics Doklady. 10 (8): 707–710. 
+1. Kahn, F.M., Doppke, K. P., Hogstrom, K. R., Kutcher, G. J., Nath, R., Prasad, S. C., Purdy, J. A., Rozenfeld, M. and Werner, B. L. (1991), Clinical electron-beam dosimetry: Report of AAPM Radiation Therapy Committee Task Group No. 25. Medical Physics 18 (1): 73-109. [doi: 10.1118/1.596695](http://dx.doi.org/10.1118/1.596695)
+
+1. Levenshtein, V. I. (1966), Binary codes capable of correcting deletions, insertions, and reversals. Soviet Physics Doklady. 10 (8): 707–710. 
 
 1. Smilowitz, J. B., Das, I. J., Feygelman, V., Fraass, B. A., Geurts, M. W., Kry, S. F., Marshall, I. R., Mihailidis, D. N., Ouhib, Z., Ritter, T., Snyder, M. G. and Fairobent, L. (2015), AAPM Medical Physics Practice Guideline 5.a.: Commissioning and QA of Treatment Planning Dose Calculations - Megavoltage Photon and Electron Beams. Journal of Applied Clinical Medical Physics, 16: 14–34. [doi: 10.1120/jacmp.v16i5.5768](https://doi.org/10.1120/jacmp.v16i5.5768)
