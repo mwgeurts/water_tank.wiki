@@ -2,7 +2,7 @@ There are likely hundreds of applications written (both free and licensed) to vi
 
 The concept is that one can pre-calculate and export a series of static field beam DICOM volumes (see [[Reference Data]] for more information, including scripts to do this automatically in RayStation), then use this tool to analyze water tank scans in real time as they are acquired. 
 
-This could be done as part of commissioning or periodic quality assurance. One advantage to this approach during commissioning is that much of the effort to initially configure and establish preliminary beam models can be performed prior to machine availability using representative beam data (i.e. golden beam data from the vendor or from another institution), thereby compressing the machine installation to go-live timetable. This workflow is mapped below.
+This could be done as part of commissioning or periodic quality assurance. One advantage to this approach during commissioning is that much of the effort to initially configure and establish preliminary beam models can be performed prior to machine availability using representative beam data (i.e. golden beam data from the vendor or from another institution), thereby compressing the machine installation to go-live timetable. This workflow is mapped below. This iterative approach can also be combined with the convolution features of the tool to address detector volume averaging [(Barraclough, 2015)](https://doi.org/10.1088/0031-9155/60/16/6213).
 
 [[commissioning_workflow.png]]
 
