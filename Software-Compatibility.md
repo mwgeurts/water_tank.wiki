@@ -15,6 +15,6 @@ This application uses the Image Processing, Parallel Computing, Curve Fitting, a
 
 The Parallel Computing toolbox is only used if a compatible CUDA-enabled GPU card is installed during [[Gamma Evaluation]] using the `interp1()` function and during reference profile extraction using the `interp3()` function. As discussed before, if this toolbox is not available, the application will automatically revert to CPU versions of the same functions.
 
-The Curve Fitting Toolbox is 
+The Curve Fitting Toolbox is required during [[Output Factor Analysis]], which uses the `fit()` function, as well as [[Profile Smoothing]], which uses the `smooth()` function. Refer to these wiki pages for more information.
 
 The Statistics and Machine Learning toolbox is required to perform [[PDD Modeling]], which uses the `fitnlm()` function. Refer to that feature's wiki page for more information.
