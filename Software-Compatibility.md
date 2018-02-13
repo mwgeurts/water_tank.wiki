@@ -4,7 +4,7 @@ This page describes the operating system, hardware, and MATLAB versions required
 
 * [Operating System and Hardware](#operating-system-and-hardware)
 * [MATLAB Version](#matlab-version)
-* [MATLAB Toolbox](#matlab-toolboxes)
+* [MATLAB Toolboxes](#matlab-toolboxes)
 
 ## Operating System and Hardware
 
