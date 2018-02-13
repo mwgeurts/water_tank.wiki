@@ -13,4 +13,8 @@ Due to the use of some newer MATLAB functions, this application requires MATLAB 
 
 This application uses the Image Processing, Parallel Computing, Curve Fitting, and Statistics and Machine Learning toolboxes. However, only the Image Processing toolbox is required for typical use. Within the Image Processing toolbox, the `dicominfo()` and `dicomread()` functions are used.
 
-The Parallel Computing toolbox is only used if a compatible CUDA-enabled GPU card is installed during Gamma calculation, using the `interp1()` function
+The Parallel Computing toolbox is only used if a compatible CUDA-enabled GPU card is installed during Gamma calculation using the `interp1()` function and during reference profile extraction using the `interp3()` function. As discussed before, if this toolbox is not available, the application will automatically revert to CPU versions of the same functions.
+
+The Curve Fitting Toolbox is 
+
+The Statistics and Machine Learning toolbox is required to perform [[PDD Modeling]], which uses the `fitnlm()` function. Refer to that feature's wiki page for more information.
