@@ -1,4 +1,4 @@
-This page describes the operating system, hardware, and MATLAB versions required and/or validated for use with this tool.
+This page describes the operating system, hardware, and MATLAB versions required and/or validated for use with this tool. For a list of known issues or to troubleshoot issues with your software and/or hardware environment, see [[Troubleshooting]].
 
 ## Operating System and Hardware
 
