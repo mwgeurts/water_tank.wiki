@@ -10,7 +10,7 @@ The MATLAB App and compiled versions of this tool inclued several representative
 
 ## Create Reference CT
 
-The first step in calculating reference dose volumes is to import a phantom CT. If you do not already have one, a [MATLAB script is included](https://github.com/mwgeurts/water_tank/blob/master/CreateReferenceCT.m) to create a 65.1 cm x 65.1 cm x 40.1 cm voxel CT (1 mm<sup>3</sup> resolution) consisting of a uniform 0 HU volume paded by -1024 HU voxels and with DICOM center (0,0,0) centered in the IEC X and Y dimensions and on the positive surface of the 0 HU volume in the IEC Z dimension. A python script is also available for download from the [ray_scripts repository](https://github.com/mwgeurts/ray_scripts).
+The first step in calculating reference dose volumes is to import a phantom CT. If you do not already have one, a [MATLAB script is included](https://github.com/mwgeurts/water_tank/blob/master/CreateReferenceCT.m) to create a 65.1 cm x 65.1 cm x 40.1 cm voxel CT (1 mm<sup>3</sup> resolution) consisting of a uniform 0 HU volume paded by -1024 HU voxels and with DICOM center (0,0,0) centered in the IEC X and Y dimensions and on the positive surface of the 0 HU volume in the IEC Z dimension. A python script is also available for download from the [ray_scripts](https://github.com/mwgeurts/ray_scripts) repository.
 
 ## Calculate Reference Plans
 
