@@ -18,7 +18,7 @@ After importing the reference CT, place one beam for each reference field. If us
 
 Calculate each field using the smallest resolution possible and clinical dose algorithm. Then, export the DICOM RT Plan and all individual beam doses to a folder for import into the Water Tank TPS Comparison Tool. Note, the DICOM files may be stored within the same folder or different sub-directories.
 
-A [script is available in the ray_scripts repository](https://github.com/mwgeurts/ray_scripts/wiki/Create-Water-Tank-Plans) to automatically generate a series of jaw defined, EDW, MLC defined, and electron fields for any number of treatment machines and SSD setups in [RayStation](https://www.raysearchlabs.com/raystation/). You will need to edit the machine name list to match your commissioned machines as well as export location within the script prior to use.
+A [script is available in the ray_scripts repository](https://github.com/mwgeurts/ray_scripts/blob/master/general/CreateWaterTankPlans.py) to automatically generate a series of jaw defined, EDW, MLC defined, and electron fields for any number of treatment machines and SSD setups in [RayStation](https://www.raysearchlabs.com/raystation/). You will need to edit the machine name list to match your commissioned machines as well as export location within the script prior to use.
 
 ## Change the Reference Folder Location
 
