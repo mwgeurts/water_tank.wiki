@@ -34,7 +34,7 @@ There are three ways to define origin for each reference dose:
 
 1. To apply the same origin to all reference files, set the  `REFERENCE_ORIGINX`, `REFERENCE_ORIGINY`, and `REFERENCE_ORIGINZ` values specified in `config.txt`.
 
-1. To apply different origins to different sub-folders, save a file named `origin.txt` in the same sub-directory as the `.dcm` files.
+1. To apply different origins to different sub-folders, save a file named `origin.txt` in the same sub-directory as the `.dcm` files. This can be useful if different reference CT images exist or when using an SAD tank/detector setup. 
 
 ## Organize Dose Volumes into Reference Folder
 
