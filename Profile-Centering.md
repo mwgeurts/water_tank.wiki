@@ -22,7 +22,7 @@ Several profile centering methods and penumbra statistics compute the "width" of
 1. The same steps are performed on the upper side of the profile to find the upper threshold position.
 
 1. The width is the difference between the upper and lower thresholds, while the center is the mean.
-
+<br><br>
 [[fwhm_example.png]]
 
 ## Reference Centering
