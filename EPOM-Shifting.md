@@ -4,5 +4,5 @@ The **Shift by EPOM** data processing feature will adjust the profile depth (IEC
 |--------|-------------|
 | None | No shift is applied to the profile data |
 | Manual | The UI will prompt to enter a shift. Positive values will shift the depth of each data point in the positive IEC Z direction (upstream, or shallower depth) direction. |
-| 0.6 rcav | The profile data points will be shifted upstream by 60% of the selected detector's radius (defined in the detector config file, see [[Detector List]] for details). Used for photon beams. |
-| 0.5 rcav | The profile data points will be shifted upstream by 50% of the selected detector's radius (defined in the detector config file, see [[Detector List]] for details). Used for electron beams. |
+| 0.6&nbsp;rcav | The profile data points will be shifted upstream by 60% of the selected detector's radius (defined in the detector config file, see [[Detector List]] for details). Used for photon beams. |
+| 0.5&nbsp;rcav | The profile data points will be shifted upstream by 50% of the selected detector's radius (defined in the detector config file, see [[Detector List]] for details). Used for electron beams. |
