@@ -5,7 +5,7 @@ The MATLAB App and compiled versions of this tool inclued several representative
 * [Create Reference CT](#create-reference-ct)
 * [Calculate Reference Plans](#calculate-reference-plans)
 * [Change the Reference Folder Location](#change-the-reference-folder-location)
-* [Define Isocenter](#define-isocenter)
+* [Define Origin](#define-origin)
 * [Organize Dose Volumes into Reference Folder](#organize-dose-volumes-into-reference-folder)
 
 ## Create Reference CT
@@ -24,9 +24,19 @@ A [script is available in the ray_scripts repository](https://github.com/mwgeurt
 
 The `REFERENCE_PATH` value specified in the [[Configuration Options]] file `config.txt` determines where the Water Tank TPS Comparison tool will scan for reference dose volumes. By default, the value is `./reference`, which is a sub-folder of the application. If you have installed the tool as an App or installed a compiled version, it may be more logical to change this value to a different location.
 
-## Define Isocenter
+## Define Origin
 
-If your reference plans are set to use an isocenter other than DICOM center (0,0,0), edit the `REFERENCE_ISOX`, `REFERENCE_ISOY`, and `REFERENCE_ISOZ` values specified in the [[Configuration Options]] file `config.txt` to the DICOM position of isocenter. The Water Tank TPS Comparison Tool will use this coordinate position to extract the reference profile. Alternatively, if you have different reference volumes with different isocenter positions, set the `ASK_REFERENCE_ISO` setting to 1 to prompt you each time you load a water tank profile.
+This application uses parses and uses the reference system of the measurement system, which generally is centered in the IEC X and Y dimensions on the beam central axis, with positive depth values (IEC -Z) and an origin at the measurement phantom surface. In order to extract reference dose profiles within the same coordinate system, the measurement reference coordinate system origin in DICOM coordinates must be specified.
+
+There are three ways to define origin for each reference dose:
+
+1. To be prompted each time you load a reference file, set the `ASK_REFERENCE_ISO` flag to 1 in the [[Configuration Options]] file `config.txt`.
+
+1. To apply the same origin to all reference files, set the  `REFERENCE_ORIGINX`, `REFERENCE_ORIGINY`, and `REFERENCE_ORIGINZ` values specified in `config.txt`.
+
+1. To apply different origins to different SSD subfolders, save a file named `origin.txt` in the same subdirectory as the `.dcm` files. Note, using the **Import Reference** function will automatically generate `origin.txt` files assuming that the detector origin is defined along the central axis at the phantom surface.
+
+Depending on whether you use a SSD or SAD setup, your choice of ORIGIN may differ. For SSD setup, it is common for the entire water tank to be moved up or down with changes in SSD. In this situation, if you are using the same CT for reference dose calculation, you will need to change the origin for each SSD as the DICOM position of the water tank origin is changing. For SAD setup, where the water level changes with SSD but the scan coordinate system does not change, or when using planar detector arrays where additional buildup is added on top without moving the couch, the origin would not change between different SSD reference files.
 
 ## Organize Dose Volumes into Reference Folder
 
