@@ -11,13 +11,19 @@ The **Center Profiles** data processing option will center measured IEC X, Y, or
 
 ## FWXM Calculation
 
-Several profile centering methods and penumbra statistics compute the "width" of the profile according to some percentage of the maximum value (50% or FWHM, 25% or FWQM, etc.). The `FWXM()` private function is used to compute this value, according to the following algorithm. Note that although the profile is not required to be symmetric, errors can occur in the algorithm if noise or other obscurities are present such that there are more than two positions where the profile crosses the provided threshold (50%, 25%, etc.)
+Several profile centering methods and penumbra statistics compute the "width" of the profile according to some percentage of the maximum value (50% or FWHM, 25% or FWQM, etc.). The `FWXM()` private function is used to compute this value, according to the following algorithm. Note that although the profile is not required to be symmetric, errors can occur in the algorithm if noise or other obscurities are present such that there are more than two positions where the profile crosses the provided threshold (50%, 25%, etc.). 
 
 1. First, the index of the data point with the maximum signal is identified. Data points with indices below this index are referred to as the "lower" side of the profile, while larger indices are referred to as the "upper" side. 
 
 1. Next, the index of the lower data point just below the provided threshold (50%, 25%, etc.) is identified using the `find()` function.
 
-1. The four data points immediately surrounding the lower index are linearly interpolated 
+1. The four data points immediately surrounding the lower index are linearly interpolated to find the exact position at the threshold. This is the lower threshold position.
+
+1. The same steps are performed on the upper side of the profile to find the upper threshold position.
+
+1. The width is the difference between the upper and lower thresholds, while the center is the mean.
+
+[[fwhm_example.png]]
 
 ## Reference Centering
 
