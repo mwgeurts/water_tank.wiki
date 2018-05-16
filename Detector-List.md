@@ -5,5 +5,3 @@ The [[Configuration Options]] `DETECTOR_FILE` setting specifies the location of 
 * [[Detector Convolution]] The cavity radius is used by several reference data convolution methods, either as a limit parameter during optimization or as a kernel parameter. Note, if Herrup's convolution method [(Herrup, 2005)](https://doi.org/10.1118/1.2128086) is selected, the detector cylinder height is also required, which is stored internally within [ConvolveProfiles.m](https://github.com/mwgeurts/water_tank/blob/master/private/ConvolveProfiles.m).
 
 If the `ASK_RCAV` boolean [[Configuration Options]] setting is set to 1, the user is prompted to enter a cavity radius each time a profile is loaded. This user-entered value will override the value within this file.
-
-[[detector_file.png]]
