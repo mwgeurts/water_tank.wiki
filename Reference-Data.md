@@ -34,9 +34,7 @@ There are three ways to define origin for each reference dose:
 
 1. To apply the same origin to all reference files, set the  `REFERENCE_ORIGINX`, `REFERENCE_ORIGINY`, and `REFERENCE_ORIGINZ` values specified in `config.txt`.
 
-1. To apply different origins to different SSD subfolders, save a file named `origin.txt` in the same subdirectory as the `.dcm` files. Note, using the **Import Reference** function will automatically generate `origin.txt` files assuming that the detector origin is defined along the central axis at the phantom surface.
-
-Depending on whether you use a SSD or SAD setup, your choice of ORIGIN may differ. For SSD setup, it is common for the entire water tank to be moved up or down with changes in SSD. In this situation, if you are using the same CT for reference dose calculation, you will need to change the origin for each SSD as the DICOM position of the water tank origin is changing. For SAD setup, where the water level changes with SSD but the scan coordinate system does not change, or when using planar detector arrays where additional buildup is added on top without moving the couch, the origin would not change between different SSD reference files.
+1. To apply different origins to different sub-folders, save a file named `origin.txt` in the same sub-directory as the `.dcm` files.
 
 ## Organize Dose Volumes into Reference Folder
 
