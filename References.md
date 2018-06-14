@@ -4,7 +4,7 @@
 
 1. Burns, D. T., Ding, G. X. and Rogers, D. W. (1996), R<sub>50</sub> as a beam quality specifier for selecting stopping‐power ratios and reference depths for electron dosimetry. Med. Phys., 23: 383-388. [doi:10.1118/1.597893](https://doi.org/10.1118/1.597893)
 
-1. DIN Deutsches Institut für Normung (2008), Dosismessverfahren nach der Sondenmethode für Photonen- und Elektronenstrahlung, Teil 2: Ionisationsdosimetrie, Deutsche Norm DIN 6800-2, Deutsches Institut fur Normung, Berlin.
+1. DIN Deutsches Institut für Normung (2008), Dosismessverfahren nach der Sondenmethode für Photonen- und Elektronenstrahlung, Teil 2: Ionisationsdosimetrie, Deutsche Norm DIN 6800-2, Deutsches Institut fur Normung, Berlin. [www.beuth.de](https://www.beuth.de/en/standard/din-6800-2/105666743)
 
 1. Ding, G. X., Rogers, D. W. and Mackie, T. R. (1995), Calculation of stopping‐power ratios using realistic clinical electron beams. Med. Phys., 22: 489-501. [doi:10.1118/1.597581](https://doi.org/10.1118/1.597581)
 
