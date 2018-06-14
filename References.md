@@ -14,6 +14,8 @@
 
 1. Levenshtein, V. I. (1966), Binary codes capable of correcting deletions, insertions, and reversals. Soviet Physics Doklady. 10 (8): 707–710. 
 
+1. Schulz, R. J., Almond, P. R., Cunningham, J. R., Holt, J. G., Loevinger, R., Suntharalingam, N., Wright, K. A., Nath, R., Lempert, G. D. (1983), A protocol for the determination of absorbed dose from high‐energy photon and electron beams. Med. Phys., 10: 741-771. doi:10.1118/1.595446
+
 1. Smilowitz, J. B., Das, I. J., Feygelman, V., Fraass, B. A., Geurts, M. W., Kry, S. F., Marshall, I. R., Mihailidis, D. N., Ouhib, Z., Ritter, T., Snyder, M. G. and Fairobent, L. (2015), AAPM Medical Physics Practice Guideline 5.a.: Commissioning and QA of Treatment Planning Dose Calculations - Megavoltage Photon and Electron Beams. Journal of Applied Clinical Medical Physics, 16: 14–34. [doi:10.1120/jacmp.v16i5.5768](https://dx.doi.org/10.1120/jacmp.v16i5.5768)
 
 1. Svensson, H., Almond, P., Brahme, A., Dutreix, A., Leetz, H. K. (1984), Report 35, Journal of the International Commission on Radiation Units and Measurements, 18 (2): NP. [doi:10.1093/jicru/os18.2.Report35](https://doi.org/10.1093/jicru/os18.2.Report35)
