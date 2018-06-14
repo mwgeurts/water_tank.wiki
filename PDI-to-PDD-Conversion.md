@@ -16,7 +16,7 @@ R<sub>50</sub> = 1.029 * I<sub>50</sub> - 0.06 cm (for 2 &lt; I<sub>50</sub> &lt
 
 R<sub>50</sub> = 1.059 * I<sub>50</sub> - 0.37 cm (for I<sub>50</sub> &gt; 10 cm)
 
-# R<sub>p</sub> Calculation 
+## R<sub>p</sub> Calculation 
 
 The electron practical range R<sub>p</sub> is defined by ICRU Report 35 [[(Svensson 1984)|References]] as the point where the tangent at the steepest point (the inflection point) on the almost straight descending portion of the depth versus absorbed dose curve meets the extrapolated bremsstrahlung background. AAPM Report 32 [[(Kahn 1991)|References]], section III discusses how depth-ionization curves can be used with similar accuracy to compute R<sub>p</sub>. R<sub>p</sub> is computed for AAPM TG-25 and TG-51 PDD conversion according to the following description.
 
