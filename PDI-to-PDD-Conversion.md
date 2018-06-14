@@ -8,7 +8,7 @@ The **Convert PDI to PDD** data processing option will convert depth-ionization 
 | DIN 6800-2 | Computes PDD according to the German DIN 6800-2 protocol, using empirical model by Burns and P<sub>repl</sub> described below (note, the P<sub>repl</sub> differs from AAPM TG-51). |
 | IAEA TRS-398 | Computes PDD according to the German DIN 6800-2 protocol, using empirical model by Burns, and without a P<sub>repl</sub> correction (TRS-398 recommends against using cylindrical chambers for electron PDD measurements). |
 
-# R<sub>50</sub> Calculation
+## R<sub>50</sub> Calculation
 
 The depth in the measured medium at which the absorbed dose falls to 50% of the maximum dose R<sub>50</sub> is computed for all methods according to the following empirical equations using I<sub>50</sub> [[(Ding 1995, Huq 1997)|References]]:
 
@@ -22,11 +22,16 @@ The electron practical range R<sub>p</sub> is defined by ICRU Report 35 [[(Svens
 
 To compute the tangent at the inflection point, the maximum slope (linearly fit over +/- 1 mm to reduce the effects of noise) of the depth-ionization data is computed. The intersection of this tangent with the extrapolated bremsstrahlung background is then computed. The intersection from the two fits is computed using the MATLAB `roots()` function. There are two available settings for extrapolating bremsstrahlung background that can be set in the [[Configuration Options]]: `LINEAR_FIT` and `LAST_VALUE`. If `LINEAR_FIT`, a weighted linear fit is made to the data, using weights equal to the squared difference from maximum profile value. This fit works well when data exists at least 1 cm beyond the practical range. `LAST_VALUE` will assume a uniform bremsstrahlung contamination equal to the last data point in the profile.
 
-# Mean Energy 
+## Mean Energy 
+
+The mean electron energy with depth is computed during AAPM TG-25 and TG-51 PDD conversion using the following formula from AAPM Report 32 [[(Kahn 1991)|References]] equations 15 and 16, where C<sub>4</sub> = 2.33 MeV/cm [[(Schulz 1983)|References]], d is the depth, and R<sub>p</sub> is the practical range computed above.
+
+E = C<sub>4</sub> * R<sub>50</sub> * (1 - d / R<sub>p</sub>)
+
+For AAPM TG-25, the mean electron energy is used to look up the stopping power ratios using Table II. In AAPM TG-25 and TG-51, this energy is also used to compute P<sub>repl</sub> as described below.
+
+## Burns Empirical Model
 
 
-# Burns Empirical Model
 
-
-# P<sub>repl</sub> Correction
-
+## P<sub>repl</sub> Correction
