@@ -1,4 +1,4 @@
-The **Convert PDI to PDD** data processing option will convert depth-ionization profiles to depth-dose profiles according to one of the following protocols. References for each profile can be found under [[References]]. This option only affects electron depth profiles; photon depth profiles are assumed to be depth-dose. A profile is considered to be an electron profile if the **Beam Energy** reference profile dropdown menu has units of MeV.
+The **Convert PDI to PDD** data processing option will convert depth-ionization profiles to depth-dose profiles according to one of the following protocols. References for each method can be found under [[References]]. This option only affects electron depth profiles; photon depth profiles are assumed to be depth-dose. A profile is considered to be an electron profile if the **Beam Energy** reference profile dropdown menu has units of MeV.
 
 | Method | Description |
 |--------|-------------|
