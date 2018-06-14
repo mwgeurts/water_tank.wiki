@@ -16,6 +16,6 @@
 
 1. Smilowitz, J. B., Das, I. J., Feygelman, V., Fraass, B. A., Geurts, M. W., Kry, S. F., Marshall, I. R., Mihailidis, D. N., Ouhib, Z., Ritter, T., Snyder, M. G. and Fairobent, L. (2015), AAPM Medical Physics Practice Guideline 5.a.: Commissioning and QA of Treatment Planning Dose Calculations - Megavoltage Photon and Electron Beams. Journal of Applied Clinical Medical Physics, 16: 14–34. [doi: 10.1120/jacmp.v16i5.5768](https://dx.doi.org/10.1120/jacmp.v16i5.5768)
 
-1. H. Svensson, P. Almond, A. Brahme, A. Dutreix, H. K. Leetz; Report 35, Journal of the International Commission on Radiation Units and Measurements, Volume os18, Issue 2, 15 September 1984, Pages NP, https://doi.org/10.1093/jicru/os18.2.Report35
+1. Svensson, H., Almond, P., Brahme, A., Dutreix, A., Leetz, H. K. (1984), Report 35, Journal of the International Commission on Radiation Units and Measurements, 18 (2): NP. https://doi.org/10.1093/jicru/os18.2.Report35
 
 1. Yao, W. and Farr, J. B. (2015), Determining the optimal dosimetric leaf gap setting for rounded leaf-end multileaf collimator systems by simple test fields. Journal of Applied Clinical Medical Physics, 16: 65–77. [doi:10.1120/jacmp.v16i4.5321](https://dx.doi.org/10.1120/jacmp.v16i4.5321)
