@@ -2,7 +2,7 @@
 
 1. Barraclough, B., Li, J. G., Lebron, S., Fan, Q., Liu, C. and Yan, G. (2015), A novel convolution-based approach to address ionization chamber volume averaging effect in model-based treatment planning systems. Physics in Medicine & Biology, 60 (16): 6213-26. [doi:10.1088/0031-9155/60/16/6213](https://doi.org/10.1088/0031-9155/60/16/6213)
 
-1. Burns, D. T., Ding, G. X. and Rogers, D. W. (1996), R50 as a beam quality specifier for selecting stopping‐power ratios and reference depths for electron dosimetry. Med. Phys., 23: 383-388. [doi:10.1118/1.597893](https://doi.org/10.1118/1.597893)
+1. Burns, D. T., Ding, G. X. and Rogers, D. W. (1996), R<sub>50</sub> as a beam quality specifier for selecting stopping‐power ratios and reference depths for electron dosimetry. Med. Phys., 23: 383-388. [doi:10.1118/1.597893](https://doi.org/10.1118/1.597893)
 
 1. Ding, G. X., Rogers, D. W. and Mackie, T. R. (1995), Calculation of stopping‐power ratios using realistic clinical electron beams. Med. Phys., 22: 489-501. [doi:10.1118/1.597581](https://doi.org/10.1118/1.597581)
 
