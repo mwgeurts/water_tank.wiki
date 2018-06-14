@@ -39,3 +39,11 @@ The AAPM TG-51, DIN 6800-2, and IAEA TRS-398 methods all use the following empir
 (L/&rho;)<sup>water</sup><sub>air</sub> = (1.0752 - 0.50867 * ln(R<sub>50</sub>) + 0.08867 * ln(R<sub>50</sub>)^2 - 0.08402 * d/R<sub>50</sub>) / <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(1 - 0.42806 * ln(R<sub>50</sub>) + 0.064627 * ln(R<sub>50</sub>)^2 + 0.003085 * ln(R<sub>50</sub>)^3 - 0.1246 * d/R<sub>50</sub>)
 
 ## P<sub>repl</sub> Correction
+
+The chamber replacement factor P<sub>repl</sub> is computed two different ways, depending on protocol. For AAPM TG-25 and TG-51, the mean energy computed above and chamber diameters are used to interpolate a value from Table V in Report 32 (Kahn 1991). A warning will be logged if the selected chamber diameter exceeds the range of this table (3 to 7 mm).
+
+For DIN 6800-2, P<sub>repl</sub> is computed using the following empirical fit, where d is the depth and x is the chamber diameter. For depths beyond the limit where P<sub>repl</sub> is positive, no correction is applied.
+
+P<sub>repl</sub> = (1 - 0.02155 * x/10 * exp(-0.2525 * R<sub>50</sub> * (1 - d/(1.271 * R<sub>50</sub> - 0.23))))
+
+As mentioned above, TRS-398 recommends against using cylindrical chambers for electron PDD measurements, therefore no P<sub>repl</sub> is computed. A warning is logged if a cylindrical chamber is used with this protocol.
