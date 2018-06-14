@@ -40,10 +40,10 @@ The AAPM TG-51, DIN 6800-2, and IAEA TRS-398 methods all use the following empir
 
 ## P<sub>repl</sub> Correction
 
-The chamber replacement factor P<sub>repl</sub> is computed two different ways, depending on protocol. For AAPM TG-25 and TG-51, the mean energy computed above and chamber diameters are used to interpolate a value from Table V in Report 32 (Kahn 1991). A warning will be logged if the selected chamber diameter exceeds the range of this table (3 to 7 mm).
+The chamber replacement factor P<sub>repl</sub> is computed two different ways, depending on protocol. For AAPM TG-25 and TG-51, the mean energy computed above and chamber diameters are used to interpolate a value from Table V in Report 32 (Kahn 1991). A warning will be [[logged|Troubleshooting]] if the selected chamber diameter exceeds the range of this table (3 to 7 mm).
 
 For DIN 6800-2, P<sub>repl</sub> is computed using the following empirical fit, where d is the depth and x is the chamber diameter. For depths beyond the limit where P<sub>repl</sub> is positive, no correction is applied.
 
 P<sub>repl</sub> = (1 - 0.02155 * x/10 * exp(-0.2525 * R<sub>50</sub> * (1 - d/(1.271 * R<sub>50</sub> - 0.23))))
 
-As mentioned above, TRS-398 recommends against using cylindrical chambers for electron PDD measurements, therefore no P<sub>repl</sub> is computed. A warning is logged if a cylindrical chamber is used with this protocol.
+As mentioned above, TRS-398 recommends against using cylindrical chambers for electron PDD measurements, therefore no P<sub>repl</sub> is computed. A warning is [[logged|Troubleshooting]] if a cylindrical chamber is used with this protocol.
