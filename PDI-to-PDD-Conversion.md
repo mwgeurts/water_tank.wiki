@@ -28,12 +28,14 @@ There are two available settings for extrapolating bremsstrahlung background tha
 
 The mean electron energy with depth is computed during AAPM TG-25 and TG-51 PDD conversion using the following formula from AAPM Report 32 [[(Kahn 1991)|References]] equations 15 and 16, where C<sub>4</sub> = 2.33 MeV/cm [[(Schulz 1983)|References]], d is the depth, and R<sub>p</sub> is the practical range computed above.
 
-E = C<sub>4</sub> * R<sub>50</sub> * (1 - d / R<sub>p</sub>)
+E = 2.33 * R<sub>50</sub> * (1 - d / R<sub>p</sub>)
 
 For AAPM TG-25, the mean electron energy is used to look up the stopping power ratios using Table II. In AAPM TG-25 and TG-51, this energy is also used to compute P<sub>repl</sub> as described below.
 
 ## Burns Empirical Model
 
+The AAPM TG-51, DIN 6800-2, and IAEA TRS-398 methods all use the following empirical stopping power model by [[Burns et al. (1996)|References]] to convert from PDI to PDD, where d is the depth and R<sub>50</sub> is computed above.
 
+(L/&rho;)<sup>water</sup><sub>air</sub> = (1.0752 - 0.50867 * log(R<sub>50</sub>) + 0.08867 * log(R<sub>50</sub>)^2 - 0.08402 * d/R<sub>50</sub>) / (1 - 0.42806 * log(R<sub>50</sub>) + 0.064627 * log(R<sub>50</sub>)^2 + 0.003085 * log(R<sub>50</sub>)^3 - 0.12460 * d/R<sub>50</sub>)
 
 ## P<sub>repl</sub> Correction
