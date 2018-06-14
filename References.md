@@ -2,9 +2,13 @@
 
 1. Barraclough, B., Li, J. G., Lebron, S., Fan, Q., Liu, C. and Yan, G. (2015), A novel convolution-based approach to address ionization chamber volume averaging effect in model-based treatment planning systems. Physics in Medicine & Biology, 60 (16): 6213-26. [doi: 10.1088/0031-9155/60/16/6213](https://doi.org/10.1088/0031-9155/60/16/6213)
 
+1. Ding, G. X., Rogers, D. W. and Mackie, T. R. (1995), Calculation of stopping‐power ratios using realistic clinical electron beams. Med. Phys., 22: 489-501. [doi:10.1118/1.597581](https://doi.org/10.1118/1.597581).
+
 1. Gao, S., Balter, P. A., Rose, M. and Simon, W. E. (2016), A comparison of methods for monitoring photon beam energy constancy. Journal of Applied Clinical Medical Physics, 17: 242–253. [doi: 10.1120/jacmp.v17i6.6454](https://dx.doi.gov/10.1120/jacmp.v17i6.6454)
 
 1. Herrup, D., Chu, J., Cheung, H. and Pankuch, M. (2005), Determination of penumbral widths from ion chamber measurements. Med. Phys., 32: 3636–3640. [doi:10.1118/1.2128086](http://dx.doi.org/10.1118/1.2128086).
+
+1. Huq, M. S., Yue, N. and Suntharalingam, N. (1997), Experimental determination of fluence correction factors at depths beyond d<sub>max</sub> for a Farmer type cylindrical ionization chamber in clinical electron beams. Med. Phys., 24: 1609-1613. [doi:10.1118/1.597978](https://doi.org/10.1118/1.597978)
 
 1. Kahn, F.M., Doppke, K. P., Hogstrom, K. R., Kutcher, G. J., Nath, R., Prasad, S. C., Purdy, J. A., Rozenfeld, M. and Werner, B. L. (1991), Clinical electron-beam dosimetry: Report of AAPM Radiation Therapy Committee Task Group No. 25. Medical Physics 18 (1): 73-109. [doi: 10.1118/1.596695](http://dx.doi.org/10.1118/1.596695)
 
