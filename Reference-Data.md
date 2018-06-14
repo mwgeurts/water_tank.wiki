@@ -14,7 +14,7 @@ The first step in calculating reference dose volumes is to import a phantom CT. 
 
 ## Calculate Reference Plans
 
-After importing the reference CT, place one beam for each reference field. If using the included Import Reference tool to import and organize reference dose volumes, name each field using the following notation: `Energy_SSD_Field Size`, where `Energy` is the beam energy with units (`6 MV` for photons or `12 MeV` for electrons), SSD is the SSD in cm (the units can optionally be included), and `Field Size` is a description of the field (for example, `10 x 10` for an open 10 cm x 10 cm field) Note that all three parameters may contain spaces and alphanumeric characters, but not underscores (_). 
+After importing the reference CT, place one beam for each reference field. If using the included Import Reference tool to import and organize reference dose volumes, name each field using the following notation: `Energy_SSD_Field Size`, where `Energy` is the beam energy with units (`6 MV` for photons or `12 MeV` for electrons), SSD is the SSD in cm (the units can optionally be included), and `Field Size` is a description of the field (for example, `10 x 10` for an open 10 cm x 10 cm field) Note that all three parameters may contain spaces and alphanumeric characters, but not underscores (_). The SSD field can also be used to distinguish between different media (air, water, etc.).
 
 Calculate each field using the smallest resolution possible and clinical dose algorithm. Then, export the DICOM RT Plan and all individual beam doses to a folder for import into the Water Tank TPS Comparison Tool. Note, the DICOM files may be stored within the same folder or different sub-directories.
 
