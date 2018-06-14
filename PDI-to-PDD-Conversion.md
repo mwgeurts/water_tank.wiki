@@ -3,13 +3,18 @@ The **Convert PDI to PDD** data processing option will convert depth-ionization 
 | Method | Description |
 |--------|-------------|
 | None | No adjustment is applied. |
-| AAPM TG-25 | Computes  |
-| AAPM TG-51 |  |
+| AAPM TG-25 | Computes PDD according to equation 11 in AAPM Report 21, section II.E.2. R<sub>50</sub>, R<sub>P</sub>, and mean energy are computed as described below, then used to look up the stopping power ratios from Table II (with bremsstrahlung tail removed). |
+| AAPM TG-51 | Computes PDD according to section X.D in AAPM Report 67, using Burns empirical model. |
 | DIN 6800-2 |  |
 | IAEA TRS-398 |  |
 
-# R50 Calculation
+# R<sub>50</sub> Calculation
 
+
+# R<sub>p</sub> Calculation 
+
+
+# Mean Energy 
 
 
 # Burns Empirical Model
