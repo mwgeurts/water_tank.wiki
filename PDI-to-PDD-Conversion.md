@@ -36,6 +36,6 @@ For AAPM TG-25, the mean electron energy is used to look up the stopping power r
 
 The AAPM TG-51, DIN 6800-2, and IAEA TRS-398 methods all use the following empirical stopping power model by [[Burns et al. (1996)|References]] to convert from PDI to PDD, where d is the depth and R<sub>50</sub> is computed above.
 
-(L/&rho;)<sup>water</sup><sub>air</sub> = (1.0752 - 0.50867 * log(R<sub>50</sub>) + 0.08867 * log(R<sub>50</sub>)^2 - 0.08402 * d/R<sub>50</sub>) / (1 - 0.42806 * log(R<sub>50</sub>) + 0.064627 * log(R<sub>50</sub>)^2 + 0.003085 * log(R<sub>50</sub>)^3 - 0.12460 * d/R<sub>50</sub>)
+(L/&rho;)<sup>water</sup><sub>air</sub> = (1.0752 - 0.50867 * log(R<sub>50</sub>) + 0.08867 * log(R<sub>50</sub>)^2 - 0.08402 * d/R<sub>50</sub>) / <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(1 - 0.42806 * log(R<sub>50</sub>) + 0.064627 * log(R<sub>50</sub>)^2 + 0.003085 * log(R<sub>50</sub>)^3 - 0.12460 * d/R<sub>50</sub>)
 
 ## P<sub>repl</sub> Correction
