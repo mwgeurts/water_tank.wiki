@@ -31,16 +31,16 @@ The Statistics and Machine Learning toolbox is required to perform [[PDD Modelin
 
 The following table lists exported/save file formats that have been tested and observed to be compatible with this tool, as well as the expected file extension(s). Files with different file extensions can still be loaded into the tool by changing the file browser dialog filter. 
 
-| Application/Format |
-|--------------------|
-| Eclipse w2CAD (.asc) |
-| Eclipse Line Profile Export (.txt) |
-| OmniPro RFA300 ASCII BDS (.txt, .asc) |
-| OmniPro V6 RFB (.rfb) |
-| PTW MEPHYSTO ASCII (.mcc) |
-| RayStation Physics Export (.csv) |
-| SNC IC Profiler (.prm) |
-| SNC IC Profiler (.txt) |
-| SNC Water Tank (.sncxml) |
-| Standard Imaging TEMS (.csv) |
-| Standard Imaging DV1D (.csv) |
+| Application/Format | Extension | Notes |
+|--------------------|-----------|-------|
+| Eclipse w2CAD | .asc | |
+| Eclipse Line Profile Export | .txt | |
+| OmniPro RFA300 ASCII BDS | .txt, .asc | |
+| OmniPro V6 RFB | .rfb | |
+| PTW MEPHYSTO ASCII | .mcc | |
+| RayStation Physics Export | .csv | Profile selection dialog will appear allowing only selected profiles to be loaded |
+| SNC IC Profiler | .prm | Supports transverse (IEC X/Y) and diagonal profiles |
+| SNC IC Profiler | .txt | Supports transverse (IEC X/Y) and diagonal profiles |
+| SNC Water Tank | .sncxml | |
+| Standard Imaging TEMS | .csv | |
+| Standard Imaging DV1D | .csv | Only supports depth (IEC Z) profiles |
