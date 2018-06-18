@@ -36,11 +36,11 @@ The following table lists exported/save file formats that have been tested and o
 | Eclipse w2CAD (.asc) |
 | Eclipse Line Profile Export (.txt) |
 | OmniPro RFA300 ASCII BDS (.txt, .asc) |
-| OmniPro V6 RFB (.rfb)' |
+| OmniPro V6 RFB (.rfb) |
 | PTW MEPHYSTO ASCII (.mcc) |
 | RayStation Physics Export (.csv) |
 | SNC IC Profiler (.prm) |
 | SNC IC Profiler (.txt) |
-| SNC Water Tank (.sncxml)' |
+| SNC Water Tank (.sncxml) |
 | Standard Imaging TEMS (.csv) |
 | Standard Imaging DV1D (.csv) |
