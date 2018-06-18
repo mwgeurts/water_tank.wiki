@@ -37,7 +37,7 @@ Following installation, execute the application through its main function `Water
 
 ### Load Water Tank Profiles
 
-To open a profile, select the **Profile Format** from the dropdown menu under Input Data (shown below) and then click **Browse**. A file selection modal dialog box will appear allowing you to select which files to load. Note, multiple files can be selected and loaded at once. By default, the dialog box will filter out all files that do not match the file extension(s).
+To open a profile, select the **Profile Format** from the dropdown menu under Input Data (shown below) and then click **Browse**. See [[Software Compatibility]] for a list of supported file formats. A file selection modal dialog box will appear allowing you to select which files to load. Note, multiple files can be selected and loaded at once. By default, the dialog box will filter out all files that do not match the file extension(s).
 
 [[input_data.png]]
 
