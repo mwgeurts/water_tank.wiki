@@ -5,6 +5,7 @@ This page describes the operating system, hardware, and MATLAB versions required
 * [Operating System and Hardware](#operating-system-and-hardware)
 * [MATLAB Version](#matlab-version)
 * [MATLAB Toolboxes](#matlab-toolboxes)
+* [Measured File Formats](#measured-file-formats)
 
 ## Operating System and Hardware
 
@@ -25,3 +26,21 @@ The Parallel Computing toolbox is only used if a compatible CUDA-enabled GPU car
 The Curve Fitting Toolbox is required during [[Output Factor Analysis]], which uses the `fit()` function, as well as [[Profile Smoothing]], which uses the `smooth()` function. Refer to these wiki pages for more information.
 
 The Statistics and Machine Learning toolbox is required to perform [[PDD Modeling]], which uses the `fitnlm()` function. Refer to that feature's wiki page for more information.
+
+## Measured File Formats
+
+The following table lists exported/save file formats that have been tested and observed to be compatible with this tool, as well as the expected file extension(s). Files with different file extensions can still be loaded into the tool by changing the file browser dialog filter. 
+
+| Application/Format |
+|--------------------|
+| Eclipse w2CAD (.asc) |
+| Eclipse Line Profile Export (.txt) |
+| OmniPro RFA300 ASCII BDS (.txt, .asc) |
+| OmniPro V6 RFB (.rfb)' |
+| PTW MEPHYSTO ASCII (.mcc) |
+| RayStation Physics Export (.csv) |
+| SNC IC Profiler (.prm) |
+| SNC IC Profiler (.txt) |
+| SNC Water Tank (.sncxml)' |
+| Standard Imaging TEMS (.csv) |
+| Standard Imaging DV1D (.csv) |
