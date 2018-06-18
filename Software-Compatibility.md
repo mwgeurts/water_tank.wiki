@@ -37,7 +37,7 @@ The following table lists exported/save file formats that have been tested and o
 | Eclipse Line Profile Export | .txt | No | |
 | OmniPro RFA300 ASCII BDS | .txt, .asc | Yes | |
 | OmniPro V6 RFB | .rfb | Yes | |
-| PTW MEPHYSTO ASCII | .mcc | No | |
+| PTW MEPHYSTO ASCII | .mcc | No | Minimal testing has been performed |
 | RayStation Physics Export | .csv | Yes | |
 | SNC IC Profiler | .prm | No |Supports transverse (IEC X/Y) and diagonal profiles |
 | SNC IC Profiler | .txt | No |Supports transverse (IEC X/Y) and diagonal profiles |
