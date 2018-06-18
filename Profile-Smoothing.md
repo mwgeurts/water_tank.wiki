@@ -3,3 +3,6 @@ The **Smooth Data** data processing option will apply one of the following smoot
 | Method | Description |
 |--------|-------------|
 | None | No smoothing is applied. |
+| Moving Average | |
+| Robust LOESS 2&deg; Poly Fit | |
+| Savitzky-Golay | |
